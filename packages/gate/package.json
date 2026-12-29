@@ -1,0 +1,19 @@
+{
+  "name": "approval-gate",
+  "version": "1.0.0",
+  "description": "A tiny approval gate for agentic web pages: one proposal, one hash, one human approval, one release.",
+  "license": "Apache-2.0",
+  "author": "Bytes2Pro",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test test/*.test.ts"
+  }
+}

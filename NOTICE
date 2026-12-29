@@ -1,0 +1,9 @@
+Doorbell Live
+Copyright 2026 Bytes2Pro
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+- packages/gate, the look of the page and the sample business come from Doorbell
+  (https://github.com/bytes2pro/doorbell), also by Bytes2Pro, Apache-2.0.
+- Piazzolla typeface by the Piazzolla Project Authors (Huerta Tipografica),
+  SIL Open Font License 1.1, from the @fontsource-variable/piazzolla package.
